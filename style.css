@@ -19,11 +19,7 @@
     font-weight: bold;
     
 }
-.Fa-main-section{
-    max-width: 1600px;
-    height: auto;
-    margin: 0 auto;
-}
+
 .Fa-header{
     max-width: 1600px;
     height: auto;
@@ -82,12 +78,19 @@
 } 
 
 
+.Fa-main-section{
+max-width: 1600px;
+    height: 450px;
+    margin: 0 auto;
+    margin: 80px 100px;
+    
+}
 .Fa-main{
     max-width: 1600px;
     height: 450px;
     margin: 0 auto;
-    background-color: #FFF8F3;
-    margin: 80px 100px;
+    background-color: #e2c6b3;
+   
     display: flex;
     align-items: center;
     
@@ -115,4 +118,46 @@
     display: flex;
     align-items: center;
     justify-content: space-around;
+}
+.main-2{
+   
+    
+
+}
+.main-2-text{
+    text-align: center;
+
+}
+.main-2-text h3{
+    padding-top: 150px;
+}
+.main-2-text p{
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+
+.main-2-box{
+    display: flex;
+    align-items: center;
+    
+    gap: 40px;
+    
+}
+.boxes{
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 4%;
+    width: 270px;
+    height: 300px;
+}
+.boxes img{
+    padding-bottom: 30px;
+
+}
+.boxes h3{
+    padding-top: 20px;
+}
+.boxes p{
+    padding-top: 20px;
+    
 }
